@@ -14,7 +14,7 @@ Dado que trabajo con infraestructuras corporativas, organizo mis repositorios de
 
 1. 🏢 **[Caso de Estudio: Ecosistema Suraki](https://github.com/Jeralthc/Portfolio-Sistemas-Suraki)**
    *Arquitectura y análisis (sin código fuente por seguridad) de los sistemas corporativos desarrollados (Logística de Citas y HelpDesk).*
-2. 🎓 **[SGNRIG - Sistema de Gestión de Notas](https://gitlab.com/Jeralthc/sgnrig)** (Alojado en GitLab)
+2. 🎓 **[SGNRIG - Sistema de Gestión de Notas](https://gitlab.com/jeralthc-group/SGNRIG)** (Alojado en GitLab)
    *Mi proyecto principal de backend demostrando dominio de PHP nativo, sesiones seguras y arquitectura MVC desde cero.*
 3. ⚙️ **[Sistema de Gastos]**(Aquí pondrás el link al repo de GitHub cuando lo pongas público)
    *Infraestructura y despliegue usando DDEV y Fedora.*
